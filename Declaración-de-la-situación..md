@@ -1,0 +1,1 @@
+Lo que sucede es que muchos estudiantes, familias o profesores es que necesitan apoyo o ayuda de alguna manera, pero se les dificultad comunicarse con una persona en es pacífico (profesores, rectoría).
