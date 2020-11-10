@@ -1,0 +1,1 @@
+Aplicativo mediante el cual un estudiante de la institución INEM pude registrar una situación específica que está viviendo y quiera comunicarse con un un docente del INEM sea: rector, coordinador, jefe de área docente o Sico orientador. El aplicativo debe generar una alarma o correo a dicho contacto para la gestione la ayuda al estudiante. 
