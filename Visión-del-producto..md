@@ -1,1 +1,1 @@
-Es un servicio para estudiantes en el INEM que tengan necesidad de buscar la forma de comunicarse con un profesor de la institución o rectoriías, se llama INEM Te Escucha y es una plataforma web que permitirá buscar con facilidad la forma de contacto con una directiva de la institución nuestro producto ahorra tiempo y esfuerzo a la persona que esté buscando la forma de comunicarse con una directiva de la institución
+![](https://i.ibb.co/bsGzCYn/ppi.png)
