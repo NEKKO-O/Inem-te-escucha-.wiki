@@ -1,0 +1,1 @@
+base de datos : [SQL](https://github.com/NEKKO-O/Inem-te-escucha-/blob/master/bd_inem_te_escucha.sql)
